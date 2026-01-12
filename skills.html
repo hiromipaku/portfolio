@@ -1,0 +1,80 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./skills.css">
+<!-- SlickのCSS -->
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+</head>
+<body>
+  <header id="header">
+      <div class="head-image"><a href="./index.html"><img src="./images/logo.svg" alt="logo"></a></div>
+      <nav class="pc" ><div class="link">
+      <ul>
+        <li><a class="pagelink" href="#works_link">Works</a></li>
+        <li><a class="pagelink" href="#skills_link">Skills</a></li>
+        <li><a class="pagelink" href="#profile_link">Profile</a></li>
+        <li><a class="pagelink" href="#contact_link">contact</a></li>
+      </ul>
+    </div></nav>
+    <nav class="sp"><div class="link">
+      <ul>
+        <li>
+          <div class="hamburger-menu">
+            <input type="checkbox" id="menu-btn-check">
+            <label for="menu-btn-check" class="menu-btn"><span></span></label>
+            <!--ここからメニュー-->
+            <div class="menu-content">
+              <label for="menu-btn-check" class="close-btn">×</label>
+              <ul>
+                <li><a href="https://salon.io/hiromi1118/hiromiportfolio">Works</a></li>
+                <li><a href="./skills.html">Skills</a></li>
+                <li><a href="./profile.html">Profile</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+              </ul>
+            </div>
+            <!--ここまでメニュー-->
+        </div>
+        </li>
+      </ul>
+    </div></nav>   
+  </header>
+
+  <main>
+
+  <div class="main-section">
+    <h1 class="fadein">Skills</h1>
+    <div class="works">
+    <div class="work skill-icon fadein">
+      <img src="./images/html.svg" alt="workimage">
+      <h2 >HTML</h2>
+      <p>for 5 year</p>
+    </div>
+    <div class="work skill-icon fadein">
+      <img src="./images/css.svg" alt="workimage">
+      <h2 >CSS</h2>
+      <p>for 5 year</p>
+    </div>
+    <div class="work skill-icon fadein">
+      <img src="./images/js.svg" alt="workimage">
+      <h2 >JavaScript</h2>
+      <p>for 1 year</p>
+    </div> 
+  </div>           
+</div>
+
+  </main>
+
+  <footer>
+    <p>My Portfolio</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+<script src="./script.js"></script>
+
+</body>
+</html>
